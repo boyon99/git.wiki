@@ -1,1 +1,2 @@
-[블로그](https://velog.io/@boyon99)
+<a href="https://velog.io/@boyon99"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=Velog&logoColor=white"/></a>
+<a href="https://github.com/boyon99"><img src="https://img.shields.io/badge/github-181717?style=flat-square&logo=github&logoColor=white"/></a>
