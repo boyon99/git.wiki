@@ -1,1 +1,2 @@
-Welcome to the git wiki!
+- [vcs](https://github.com/boyon99/git/wiki/VCS)
+- [commit message](https://github.com/boyon99/git/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%84%B8%EC%A7%80)
